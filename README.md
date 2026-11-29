@@ -8,9 +8,24 @@
 <p align="center"><b>Udit Patidar</b> · Game Developer | AI Enthusiast | Programmer</p>
 <p align="center"><a href="https://uditpatidar.netlify.app/"><img src="./assets/links/website.svg" alt="uditpatidar.netlify.app" height="28"></a> <a href="https://www.instagram.com/uditpatidar_"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a> <a href="https://www.youtube.com/@UditXP1official"><img src="./assets/links/youtube.svg" alt="YouTube" height="28"></a></p>
 
-| 🎯 **MISSION BRIEF** | 🚀 **CURRENT OBJECTIVE** |
-|:--|:--|
-| Building cool projects with **C++**, **Python** & **JavaScript**.<br>Founder of **[ZyperNodes](https://zypernodes.cloud/)**. | Learning **Unreal Engine C++**<br>and building **3D games**. |
+
+<h2 align="center">🛠️ Tech Stack</h2>
+<hr />
+
+<p align="center"><b>Languages</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,js,html,css&theme=dark&perline=5" alt="C++, JavaScript, HTML, CSS" />
+</p>
+
+<p align="center"><b>Game Development</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=unreal&theme=dark&perline=4" alt="Unreal Engine" />
+</p>
+
+<p align="center"><b>Tools & Platforms</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,windows&theme=dark&perline=5" alt="Git, GitHub, VS Code, Windows" />
+</p>
 
 #### Telemetry
 
