@@ -8,9 +8,9 @@
 <p align="center"><b>Udit Patidar</b> · Game Developer | AI Enthusiast | Programmer</p>
 <p align="center"><a href="https://uditpatidar.netlify.app/"><img src="./assets/links/website.svg" alt="uditpatidar.netlify.app" height="28"></a> <a href="https://www.instagram.com/uditpatidar_"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a> <a href="https://www.youtube.com/@UditXP1official"><img src="./assets/links/youtube.svg" alt="YouTube" height="28"></a></p>
 
-> **Mission brief.** Building cool projects with C++, Python & JavaScript. Founder of ZyperNodes.
->
-> **Current objective.** Learning Unreal Engine C++ and building 3D games.
+| 🎯 **MISSION BRIEF** | 🚀 **CURRENT OBJECTIVE** |
+|:--|:--|
+| Building cool projects with **C++**, **Python** & **JavaScript**.<br>Founder of **[ZyperNodes](https://zypernodes.cloud/)**. | Learning **Unreal Engine C++**<br>and building **3D games**. |
 
 #### Telemetry
 
